@@ -1,0 +1,197 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  font-family: sans-serif;
+  box-sizing: border-box;
+}
+
+/*----------------------Nav----------------------------------*/
+
+.nav .icon{
+  width: 25px;
+  cursor: pointer;
+}
+.nav .whatsapp-icon{
+  width: 30px;
+}
+
+.nav .logo{
+  width: 200px;
+  cursor: pointer;
+}
+
+.banner ul li{
+  cursor: pointer;
+}
+
+/*------------------------Unstitched-section----------------------------*/
+
+.unstitched-sec img{
+  width: 300px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.unstitched-sec p:hover{
+  cursor: pointer;
+  color: rgb(255, 255, 38);
+}
+
+.unstitched-scroll img{
+  width: 150px;
+}
+
+
+.carousel-inner{
+  
+}
+
+
+/*------------------------ShopByCollection-Section--------------------------*/
+
+.shopbycollection img{
+  width: 250px;
+  height: 350px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.shopbycollection p:hover{
+  cursor: pointer;
+  color:rgb(26, 124, 1);
+}
+
+.collection-sec{
+  background-color:rgb(243, 243, 243);
+}
+
+
+/*--------------------------Fragrance-Section----------------------------*/
+
+.fragrance-background {
+  background-image: url('./images/1200x330-fragrance_b99da147-fcb8-4288-8a43-c5200c958016.webp');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  height: 50vh;
+  cursor: pointer;
+}
+
+.fragrance-background h3:hover{
+  cursor: pointer;
+  color: rgb(5, 170, 235);
+}
+
+.mgbf img{
+  width: 250px;
+  height: 350px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.mgbf .men-bg{
+  background-image: url('./images/Men_b6add8c5-ff34-4179-8592-a3597d2e84b2.webp');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+  height: 350px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.mgbf .girl-bg{
+  background-image: url('./images/Girls_9e877f75-b935-4e06-ab25-fe7e191ecd60.webp');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+  height: 350px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.mgbf .bag-bg{
+  background-image: url('./images/LB73101-FRE-256_5_-CasualHandbag_8feaaad6-9e42-4fde-80b5-6869cbe6221f.webp');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+  height: 350px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.mgbf .slipper-bg{
+  background-image: url('./images/s0717sp-038-blk_533x_e3498732-1053-4b64-a81d-1663317025a5.webp');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+  height: 350px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/*----------------------Accessories----------------------------*/
+
+.accessories{
+  background-color:rgb(149, 225, 255);
+}
+
+.accessories-scroll img{
+  width: 150px;
+}
+
+/*-------------------------Footer---------------------------*/
+
+.footer{
+  background-color:rgb(243, 243, 243);
+}
+
+.footer ul li{
+  cursor: pointer;
+  line-height: 30px;
+}
+.footer ul li:hover{
+  color: rgb(5, 170, 235);
+}
+
+.last-banner img{
+  cursor: pointer;
+}
+.last-banner p{
+  font-size: 10px;
+}
+
+
+
+.image-gallery-wrapper {
+  position: relative;
+}
+
+.image-gallery {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.image-gallery::-webkit-scrollbar {
+  display: none;
+}
+
+
+
+
+.image-gallery-wrapper {
+  position: relative;
+}
+
+.image-gallery {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.image-gallery::-webkit-scrollbar {
+  display: none; 
+}

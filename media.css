@@ -1,0 +1,118 @@
+@media screen and (max-width:768px) {
+  *{
+  margin: 0px;
+  padding: 0px;
+  font-family: sans-serif;
+  box-sizing: border-box;
+}
+
+/*----------------------Nav----------------------------------*/
+
+.nav .icon{
+  width: 25px;
+  cursor: pointer;
+}
+.nav .whatsapp-icon{
+  width: 30px;
+}
+
+.nav .logo{
+  width: 150px;
+  cursor: pointer;
+}
+
+@media (max-width: 767.98px) {
+  .carousel-mobile-60vh,
+  .carousel-inner {
+    height: 60vh;
+  }
+
+  .carousel-item img {
+    height: 60vh !important;
+    object-fit: cover;
+    object-position: center;
+  }
+}
+
+
+/*------------------------Unstitched-section----------------------------*/
+
+.unstitched-sec img{
+  width:100%;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.unstitched-scroll img{
+  width:200px;
+  padding: 10px 0px;
+}
+
+/*------------------------ShopByCollection-Section--------------------------*/
+
+.shopbycollection img{
+  width:100%;
+}
+
+/*--------------------------Fragrance-Section----------------------------*/
+
+.fragrance-background {
+  background-image: url('./images/1200x330-fragrance_b99da147-fcb8-4288-8a43-c5200c958016.webp');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  height: 50vh;
+  cursor: pointer;
+}
+
+.mgbf img{
+  width:100%;
+}
+
+.mgbf .men-bg{
+  height: 300px;
+}
+
+.mgbf .girl-bg{
+  height: 300px;
+}
+
+.mgbf .bag-bg{
+  height: 300px;
+ 
+}
+
+.mgbf .slipper-bg{
+  height: 300px;
+ 
+}
+
+/*---------------------accessories----------------------------*/
+.accessories-scroll img{
+  width: 200px;
+  padding: 10px 0px;
+}
+
+
+/*-------------------------Footer---------------------------*/
+
+.footer{
+  background-color:rgb(243, 243, 243);
+}
+
+.footer ul li{
+  cursor: pointer;
+  line-height: 30px;
+}
+.footer ul li:hover{
+  color: rgb(5, 170, 235);
+}
+
+.last-banner img{
+  cursor: pointer;
+}
+.last-banner p{
+  font-size: 10px;
+}
+}
